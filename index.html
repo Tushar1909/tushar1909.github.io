@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tushar Gupta | Full-Stack Software Engineer & Systems Architect</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            deep: '#020617',
+                            surface: '#0f172a',
+                            accent: '#6366f1',
+                            glow: '#818cf8',
+                            muted: '#94a3b8'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glow-effect:hover {
+            box-shadow: 0 0 25px -5px rgba(99, 102, 241, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-brand-deep text-slate-200 font-sans antialiased selection:bg-brand-accent selection:text-white pt-20">
+
+    <nav class="fixed top-0 left-0 w-full z-50 bg-[#020617] border-b border-slate-800/80 block">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#hero" class="font-display font-bold text-2xl tracking-tight text-white block z-50">
+                <span class="text-white">TG</span><span class="text-brand-accent">.</span>
+            </a>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium tracking-wide text-brand-muted">
+                <a href="#about" class="hover:text-white transition-colors">About</a>
+                <a href="#skills" class="hover:text-white transition-colors">Core Stack</a>
+                <a href="#projects" class="hover:text-white transition-colors">Engineering Portfolio</a>
+                <a href="#experience" class="hover:text-white transition-colors">Experience</a>
+                <a href="#contact" class="px-4 py-2 bg-brand-accent hover:bg-brand-glow text-white font-semibold rounded-lg transition-all duration-300 transform active:scale-95 shadow-lg shadow-brand-accent/20">Let's Build</a>
+            </div>
+            <div class="md:hidden flex items-center">
+                <a href="#contact" class="text-xs px-3 py-1.5 bg-slate-800 border border-slate-700 text-white font-medium rounded-md">
+                    Contact
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="relative min-h-[calc(100vh-5rem)] md:min-h-screen flex items-center justify-center py-10 md:py-12 overflow-hidden bg-[radial-gradient(circle_at_top_right,rgba(99,102,241,0.08),transparent_45%)] bg-[radial-gradient(circle_at_bottom_left,rgba(14,165,233,0.04),transparent_40%)]">
+        <div class="max-w-5xl mx-auto px-6 text-center z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-surface border border-slate-800 text-xs font-semibold tracking-wider text-brand-glow uppercase mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Available for Premium Technical Contracts
+            </div>
+            <h1 class="font-display text-4xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-none">
+                Engineering Scalable Systems & <br class="hidden md:block">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent via-indigo-400 to-cyan-400">Robust Cloud Architectures</span>
+            </h1>
+            <p class="text-base md:text-xl text-brand-muted max-w-3xl mx-auto mb-10 leading-relaxed font-light">
+                Hi, I'm <strong class="text-white font-medium">Tushar Gupta</strong>. A software engineer building high-concurrency backends, responsive interfaces, and production-grade cloud environments that scale seamlessly.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#projects" class="w-full sm:w-auto px-8 py-4 bg-brand-accent hover:bg-brand-glow text-white font-bold rounded-xl transition-all duration-300 text-center glow-effect shadow-lg shadow-brand-accent/20">Explore Project Portfolio</a>
+                <a href="#contact" class="w-full sm:w-auto px-8 py-4 bg-brand-surface hover:bg-slate-800 border border-slate-800 text-white font-bold rounded-xl transition-all duration-300 text-center">Contact Direct</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 border-t border-slate-900 bg-brand-surface/30">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-12 items-start">
+                <div class="md:col-span-5">
+                    <span class="text-xs font-bold text-brand-accent tracking-widest uppercase block mb-3">Architect Profile</span>
+                    <h2 class="font-display text-3xl md:text-4xl font-bold text-white mb-6">Execution over boilerplate. Production over sandbox.</h2>
+                    <div class="flex gap-4 mb-4">
+                        <a href="https://www.linkedin.com/in/tushar-gupta-bb513821b/" target="_blank" class="w-10 h-10 rounded-lg bg-brand-surface border border-slate-800 flex items-center justify-center text-brand-muted hover:text-white hover:border-slate-700 transition-all"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="mailto:guptatushar1909@gmail.com" class="w-10 h-10 rounded-lg bg-brand-surface border border-slate-800 flex items-center justify-center text-brand-muted hover:text-white hover:border-slate-700 transition-all"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="md:col-span-7 text-brand-muted space-y-6 text-base leading-relaxed font-light">
+                    <p>
+                        With over two years of professional software development experience, I design and build end-to-end software infrastructures. From tuning data integration layers for complex enterprise retail platforms to engineering high-throughput API frameworks, my focus is delivering measurable architectural performance.
+                    </p>
+                    <p>
+                        I work natively across modern tech ecosystems—handling complex relational data mappings, microservice orchestrations, real-time sync systems, and responsive interfaces. Agencies and teams bring me in when they need clean engineering pipelines executed cleanly and reliably.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 pt-4 border-t border-slate-800/60 text-sm">
+                        <div>
+                            <span class="block text-xs uppercase tracking-wider text-slate-500">Education</span>
+                            <strong class="text-slate-300 font-medium">B.Tech in Computer Science</strong>
+                            <span class="block text-xs text-brand-glow">MAIT | GPA: 8.92</span> 
+                        </div>
+                        <div>
+                            <span class="block text-xs uppercase tracking-wider text-slate-500">Key Domain Focus</span>
+                            <strong class="text-slate-300 font-medium">High Availability APIs</strong> 
+                            <span class="block text-xs text-brand-glow">Cloud Native (AWS, Docker, K8s)</span> 
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 border-t border-slate-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-bold text-brand-accent tracking-widest uppercase block mb-3">Capabilities Matrix</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-white">Vetted Technical Competencies</h2>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 rounded-xl bg-brand-surface border border-slate-800/80">
+                    <div class="w-12 h-12 rounded-lg bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 mb-6 text-xl"><i class="fa-solid fa-server"></i></div>
+                    <h3 class="font-display font-bold text-lg text-white mb-4">Backend Ecosystem</h3>
+                    <ul class="space-y-2.5 text-sm text-brand-muted">
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span> Node.js / Express.js </li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span> PL/SQL & Oracle Packages</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span> Socket.io Live Bridges</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span> REST Architecture Design</li>
+                    </ul>
+                </div>
+                <div class="p-6 rounded-xl bg-brand-surface border border-slate-800/80">
+                    <div class="w-12 h-12 rounded-lg bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 mb-6 text-xl"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3 class="font-display font-bold text-lg text-white mb-4">Frontend & Interface</h3>
+                    <ul class="space-y-2.5 text-sm text-brand-muted">
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span> React.js Systems</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span> Tailwind CSS Architecture</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span> UX Hooks & State Management</li>
+                    </ul>
+                </div>
+                <div class="p-6 rounded-xl bg-brand-surface border border-slate-800/80">
+                    <div class="w-12 h-12 rounded-lg bg-violet-500/10 border border-violet-500/20 flex items-center justify-center text-violet-400 mb-6 text-xl"><i class="fa-solid fa-cloud-sun"></i></div>
+                    <h3 class="font-display font-bold text-lg text-white mb-4">Infrastructure & Cloud</h3>
+                    <ul class="space-y-2.5 text-sm text-brand-muted">
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-violet-400"></span> AWS Environment Provisioning</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-violet-400"></span> Docker Containerization </li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-violet-400"></span> Kubernetes Orchestration</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-violet-400"></span> Nginx / PM2 Process Tuning</li>
+                    </ul>
+                </div>
+                <div class="p-6 rounded-xl bg-brand-surface border border-slate-800/80">
+                    <div class="w-12 h-12 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 mb-6 text-xl"><i class="fa-solid fa-database"></i></div>
+                    <h3 class="font-display font-bold text-lg text-white mb-4">Databases & Data</h3>
+                    <ul class="space-y-2.5 text-sm text-brand-muted">
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> MongoDB Architecture </li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> MySQL Relational Mapping </li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Oracle Database Layers </li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Data Integration (RIB/ODI)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 border-t border-slate-900 bg-brand-surface/20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+                <div>
+                    <span class="text-xs font-bold text-brand-accent tracking-widest uppercase block mb-3">Verified Work History</span>
+                    <h2 class="font-display text-3xl md:text-4xl font-bold text-white">Production Engineering Deployments</h2>
+                </div>
+                <p class="text-brand-muted text-sm md:text-base max-w-md font-light">
+                    Every project listed below represents systems fully architected and written to solve precise, high-impact business bottlenecks.
+                </p>
+            </div>
+
+            <div class="space-y-20">
+                <div class="grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 bg-brand-surface border border-slate-800 p-8 rounded-2xl">
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">MongoDB</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">Node.js</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">React.js</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">Kubernetes</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">AWS</span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-white mb-4">Automated Land Registry Platform</h3>
+                        <div class="space-y-4 text-brand-muted text-sm leading-relaxed">
+                            <p><strong>The Problem:</strong> Land buyers faced a lack of transparency when calculating property market rates and generating legal sales deeds, adding steep operational dependencies.</p>
+                            <p><strong>The Solution:</strong> Engineered a GIS-aware valuation system that dynamically processes localized parameters (distance grids, layout bounds, structures). It automates sales deed compilation and output verification directly upon localized rate alignment.</p>
+                        </div>
+                    </div>
+                    <div class="hidden lg:flex lg:col-span-5 text-center text-slate-500 border border-dashed border-slate-800 rounded-2xl p-12 h-64 flex-col items-center justify-center bg-brand-surface/40">
+                        <i class="fa-solid fa-map-location-dot text-4xl text-brand-accent mb-3"></i>
+                        <span class="text-sm font-semibold text-slate-300">GIS & Valuation Module</span>
+                        <span class="text-xs text-slate-500 mt-1">Automated Deed Generation Engine</span>
+                    </div>
+                </div>
+
+                <div class="grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 lg:order-last bg-brand-surface border border-slate-800 p-8 rounded-2xl">
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">Node.js</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">Express.js</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">AWS EC2</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">Docker</span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-white mb-4">High-Concurrency Mobility Routing Backends</h3>
+                        <div class="space-y-4 text-brand-muted text-sm leading-relaxed">
+                            <p><strong>The Problem:</strong> An international mobility app handling real-time ride dispatches required a high-availability infrastructure to process dynamic route calculations and complex concurrency spikes.</p>
+                            <p><strong>The Solution:</strong> Architected 40+ atomic REST endpoints to handle real-time ride tracking, driver dispatch loops, and fare criteria. Integrated an operational business management panel to monitor live transactional analytics.</p>
+                        </div>
+                    </div>
+                    <div class="hidden lg:flex lg:col-span-5 text-center text-slate-500 border border-dashed border-slate-800 rounded-2xl p-12 h-64 flex-col items-center justify-center bg-brand-surface/40">
+                        <i class="fa-solid fa-route text-4xl text-indigo-400 mb-3"></i>
+                        <span class="text-sm font-semibold text-slate-300">API Dispatch Pipeline</span>
+                        <span class="text-xs text-slate-500 mt-1">Real-Time Routing & Telemetry Logs</span>
+                    </div>
+                </div>
+
+                <div class="grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 bg-brand-surface border border-slate-800 p-8 rounded-2xl">
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">Socket.io</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">Node.js</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">PHP</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">MySQL</span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-white mb-4">Low-Latency Financial Broker Bridge</h3>
+                        <div class="space-y-4 text-brand-muted text-sm leading-relaxed">
+                            <p><strong>The Problem:</strong> Financial metrics demand fast stream processing to prevent pricing data staleness when syncing live market shifts to client interfaces.</p>
+                            <p><strong>The Solution:</strong> Established an asynchronous data bridge linked directly to broker API sockets. Designed the sync layer to refresh data nodes comprehensively every two minutes, keeping client interfaces closely aligned with rapid market price updates.</p>
+                        </div>
+                    </div>
+                    <div class="hidden lg:flex lg:col-span-5 text-center text-slate-500 border border-dashed border-slate-800 rounded-2xl p-12 h-64 flex-col items-center justify-center bg-brand-surface/40">
+                        <i class="fa-solid fa-chart-line text-4xl text-emerald-400 mb-3"></i>
+                        <span class="text-sm font-semibold text-slate-300">WebSocket Trading Stream</span>
+                        <span class="text-xs text-slate-500 mt-1">Real-Time Price Sync Engine</span>
+                    </div>
+                </div>
+
+                <div class="grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 lg:order-last bg-brand-surface border border-slate-800 p-8 rounded-2xl">
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">MongoDB</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">Node.js</span> 
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">React.js</span> 
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">Socket.IO</span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-white mb-4">Unified Educational ERP & Engagement System</h3> 
+                        <div class="space-y-4 text-brand-muted text-sm leading-relaxed">
+                            <p><strong>The Problem:</strong> Institutions operated fragmented tools for administrative attendance and student tracking, making integrated insights difficult to generate.</p>
+                            <p><strong>The Solution:</strong> Developed a unified ecosystem linking operational management blocks with live collaboration components. Programmed a background grading algorithm that calculates an engagement score on a 0-100 scale based on performance metrics.</p>
+                        </div>
+                    </div>
+                    <div class="hidden lg:flex lg:col-span-5 text-center text-slate-500 border border-dashed border-slate-800 rounded-2xl p-12 h-64 flex-col items-center justify-center bg-brand-surface/40">
+                        <i class="fa-solid fa-graduation-cap text-4xl text-cyan-400 mb-3"></i>
+                        <span class="text-sm font-semibold text-slate-300">ERP Analytics Dashboard</span>
+                        <span class="text-xs text-slate-500 mt-1">Student Attendance & Performance View</span>
+                    </div>
+                </div>
+
+                <div class="grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 bg-brand-surface border border-slate-800 p-8 rounded-2xl">
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">Node.js</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">React.js</span> 
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">MySQL</span> 
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300">Razorpay</span> 
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-white mb-4">Multi-Panel Hierarchical Commission Manager</h3> 
+                        <div class="space-y-4 text-brand-muted text-sm leading-relaxed">
+                            <p><strong>The Problem:</strong> Multi-level distribution networks require complex validation trees to accurately route variable commission cuts without processing overhead.</p>
+                            <p><strong>The Solution:</strong> Built a 4-tier ledger execution engine (Admin &rarr; Employee &rarr; Distributor &rarr; Agent) featuring role-based controls. Integrated secure payment processing channels and structured balance sheets to provide clean financial auditing layouts.</p>
+                        </div>
+                    </div>
+                    <div class="hidden lg:flex lg:col-span-5 text-center text-slate-500 border border-dashed border-slate-800 rounded-2xl p-12 h-64 flex-col items-center justify-center bg-brand-surface/40">
+                        <i class="fa-solid fa-network-wired text-4xl text-violet-400 mb-3"></i>
+                        <span class="text-sm font-semibold text-slate-300">Multi-Tier Payout Ledger</span>
+                        <span class="text-xs text-slate-500 mt-1">Hierarchical RBAC Administration Suite</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-24 border-t border-slate-900">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-bold text-brand-accent tracking-widest uppercase block mb-3">Career Trajectory</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-white">Engineering Experience</h2>
+            </div>
+
+            <div class="space-y-12 relative before:absolute before:top-2 before:bottom-2 before:left-[17px] before:w-0.5 before:bg-slate-800">
+                <div class="relative pl-12 group">
+                    <div class="absolute left-3 top-1.5 w-3 h-3 rounded-full bg-brand-accent group-hover:bg-brand-glow transition-colors ring-4 ring-brand-deep"></div>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+                        <h3 class="font-display font-bold text-xl text-white">Software Developer (Full-Time)</h3> 
+                        <span class="text-xs font-mono font-semibold px-2.5 py-1 rounded bg-brand-surface border border-slate-800 text-brand-glow">March 2024 - Present</span> 
+                    </div>
+                    <div class="text-sm text-slate-400 font-medium mb-4">Trangile Services Private Limited | Noida, India</div> 
+                    <ul class="space-y-2 text-sm text-brand-muted font-light list-disc list-inside">
+                        <li>Optimized complex Oracle PL/SQL enterprise warehouse operation modules (WINS) and backend data integration flows.</li>
+                        <li>Conducted root-cause technical troubleshooting on large-scale relational data packages, boosting pipeline execution performance by 30%.</li>
+                    </ul>
+                </div>
+
+                <div class="relative pl-12 group">
+                    <div class="absolute left-3 top-1.5 w-3 h-3 rounded-full bg-slate-700 group-hover:bg-brand-accent transition-colors ring-4 ring-brand-deep"></div>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+                        <h3 class="font-display font-bold text-xl text-white">Software Developer (Contractor)</h3> 
+                        <span class="text-xs font-mono font-semibold px-2.5 py-1 rounded bg-brand-surface border border-slate-800 text-slate-400">March 2023 - Jan 2024</span> 
+                    </div>
+                    <div class="text-sm text-slate-400 font-medium mb-4">Stoild Private Limited | Remote</div> 
+                    <ul class="space-y-2 text-sm text-brand-muted font-light list-disc list-inside">
+                        <li>Built high-throughput RESTful services using Node.js/Express, managing user authentication workflows safely for 50,000+ active user nodes.</li>
+                        <li>Integrated third-party payment routing layers and optimized React tracking components to limit client processing lag.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 border-t border-slate-900 bg-[radial-gradient(circle_at_bottom,rgba(99,102,241,0.05),transparent_50%)]">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="font-display text-4xl md:text-6xl font-bold text-white mb-6 tracking-tight">Let's build a system <br class="hidden sm:block"><span class="text-brand-accent">that scales properly.</span></h2>
+            <p class="text-brand-muted max-w-xl mx-auto mb-10 text-base md:text-lg font-light">
+                Need an engineer to take ownership of clean code implementation, cloud configuration setups, or backend architectural integrations? Let's connect.
+            </p>
+            
+            <div class="inline-grid sm:grid-cols-2 gap-4 bg-brand-surface border border-slate-800/80 p-6 rounded-2xl text-left max-w-2xl mx-auto w-full shadow-2xl">
+                <div class="p-4 rounded-xl hover:bg-slate-800/40 transition-colors">
+                    <span class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Direct Engineering Line</span>
+                    <a href="tel:+916397239387" class="text-lg font-display font-bold text-white hover:text-brand-glow transition-colors">+91 6397239387</a> 
+                </div>
+                <div class="p-4 rounded-xl hover:bg-slate-800/40 transition-colors">
+                    <span class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Business Inbox</span>
+                    <a href="mailto:guptatushar1909@gmail.com" class="text-lg font-display font-bold text-white hover:text-brand-glow transition-colors truncate block">guptatushar1909@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="mt-12 text-xs text-slate-600 font-mono tracking-widest uppercase">
+                Tushar Gupta &bull; Full-Stack Specialist &bull; Ghaziabad/Noida NCR
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
